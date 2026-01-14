@@ -1,0 +1,7 @@
+**Mis on GitHub?**
+
+GitHub on veebipõhine platvorm, kus saab hoida projekte ja hallata failide versioone Git süsteemi abil. See võimaldab salvestada muudatusi, teha koostööd ning arendada ühiselt tarkvara ja muid projekte.
+
+**Kes kasutavad GitHubi?**
+
+GitHubi kasutavad programmeerijad, õpilased, õpetajad, IT-ettevõtted ja avatud lähtekoodiga kogukonnad tarkvara arendamiseks, õppimiseks ja koostööks.
