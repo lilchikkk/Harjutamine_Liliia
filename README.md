@@ -1,0 +1,2 @@
+# Harjutamine_Liliia
+Versioonihalduse harjutamine GitHubis
